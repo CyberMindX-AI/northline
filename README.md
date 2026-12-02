@@ -21,7 +21,7 @@ The selector sets the preferred quote currency and shows an indicative USD-to-se
 
 ## Important launch checks
 - **Northline is a proposed working name, not a cleared legal/trademark name.** Complete company-name, trademark and domain checks in the target markets before adopting it permanently.
-- The contact form currently prepares an email using hello@adpilotai.com, inherited as a placeholder from the previous build. Replace this with a verified business inbox before launch.
+- The contact form prepares an email to chideraemmanuelokpala@gmail.com, and the WhatsApp chat button opens a chat with +234 704 287 9150. Move both to a verified Northline business inbox and number before a wider launch.
 - Review the final service list, commercial terms, delivery claims and supported markets with the team before publishing.
 - No customer logos, testimonials, case-study metrics or client outcome claims are fabricated on this site. Workflow examples are explicitly illustrative.
 
