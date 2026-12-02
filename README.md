@@ -11,7 +11,7 @@ Northline is the working brand direction for a global business systems, automati
 - Interactive capability selector and business workflow scenarios
 - Engagement models: discovery and assessment, project delivery, ongoing partnership
 - FAQ and project enquiry modal
-- "Northline in 70 seconds" video section below the hero (`assets/northline-demo.mp4`, 720×1280, about 2.9 MB, with a poster image; the workflows shown are illustrative)
+- "Northline in 70 seconds" video section below the hero: a 16:9 video (`assets/northline-demo.mp4`, 1280×720, about 3 MB, with a poster image) that autoplays muted and loops, pauses when scrolled out of view, has a "Tap for sound" toggle, and respects reduced-motion settings. The workflows shown are illustrative.
 - IP-based regional currency preference with manual override and dynamically populated currency choices from the open FX feed
 - Three transparent starting-price packages ($200, $500 and $1,200+) with automatic regional conversion and quote details included in project enquiry
 
